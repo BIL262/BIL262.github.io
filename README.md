@@ -30,19 +30,3 @@ github_homepage/
     └── CSN_VaR_Public_ETF_Paper.docx # 최종 학술논문 Word 원본 (OMML 수식 포함)
 ```
 
----
-
-## GitHub Pages 배포 방법
-
-1. 새 GitHub 저장소(예: `csn-var-project`)를 생성합니다.
-2. 이 `github_homepage` 폴더 안의 파일들을 저장소 루트(`main` 브랜치)에 푸시합니다.
-   ```bash
-   cd github_homepage
-   git init
-   git add .
-   git commit -m "Initial commit: CSN-VaR project archive"
-   git branch -M main
-   git remote add origin https://github.com/<계정명>/<저장소명>.git
-   git push -u origin main
-   ```
-3. GitHub 저장소의 **Settings → Pages → Build and deployment**에서 Source를 `Deploy from a branch` (`main` / `/ (root)`)로 지정하면 약 1분 뒤 홈페이지가 배포됩니다.
